@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RPaiva Instaladora Comercial</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0; padding: 0; line-height: 1.6;}
+    header {background: #222; color: #fff; padding: 20px 0; text-align: center;}
+    nav {margin-top: 10px;}
+    nav a {color: #fff; text-decoration: none; margin: 0 15px; font-weight: bold;}
+    nav a:hover {color: #f4b400;}
+    section {padding: 40px 20px; max-width: 1100px; margin: auto;}
+    h1, h2 {color: #222;}
+    .services {display: flex; flex-wrap: wrap; justify-content: space-around;}
+    .service {background: #f4f4f4; padding: 20px; margin: 10px; border-radius: 8px; flex: 1 1 300px;}
+    footer {background: #222; color: #fff; text-align: center; padding: 20px;}
+    .contact a {display: inline-block; margin: 10px; padding: 10px 20px; border-radius: 5px; background: #25D366; color: #fff; text-decoration: none;}
+    .contact a.email {background: #4285f4;}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>RPAIVA INSTALADORA COMERCIAL</h1>
+    <p>Instalação e manutenção de sistemas de segurança eletrônica</p>
+    <nav>
+      <a href="#sobre">Sobre</a>
+      <a href="#servicos">Serviços</a>
+      <a href="#contato">Contato</a>
+    </nav>
+  </header>
+
+  <section id="sobre">
+    <h2>Sobre Nós</h2>
+    <p>A <strong>RPaiva Instaladora Comercial</strong> atua com instalação e manutenção de sistemas de segurança eletrônica.  
+       Temos experiência no mercado, oferecendo soluções confiáveis em câmeras de segurança, alarmes, cercas elétricas,  
+       portões automáticos e infraestrutura elétrica para residências, condomínios e empresas.</p>
+  </section>
+
+  <section id="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="services">
+      <div class="service">
+        <h3>📹 Câmeras de Segurança</h3>
+        <p>Instalação, configuração e manutenção de sistemas de CFTV.</p>
+      </div>
+      <div class="service">
+        <h3>🚨 Alarmes e Sensores</h3>
+        <p>Proteção contra invasões com sistemas modernos de alarme.</p>
+      </div>
+      <div class="service">
+        <h3>⚡ Cercas Elétricas</h3>
+        <p>Segurança perimetral para residências, empresas e condomínios.</p>
+      </div>
+      <div class="service">
+        <h3>🔑 Portões Automáticos</h3>
+        <p>Automação, manutenção e reparo em motores de portões.</p>
+      </div>
+      <div class="service">
+        <h3>🔌 Serviços Elétricos</h3>
+        <p>Infraestrutura elétrica, aumento de carga e reformas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato" class="contact">
+    <h2>Entre em Contato</h2>
+    <p>📞 Telefone/WhatsApp: <strong>(21) 97365-7811</strong></p>
+    <p>📧 E-mail: <strong>contato@rpaivainstaladora.com.br</strong></p>
+    <a href="https://wa.me/5521973657811" target="_blank">Falar no WhatsApp</a>
+    <a class="email" href="mailto:contato@rpaivainstaladora.com.br">Enviar E-mail</a>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 - RPaiva Instaladora Comercial | Todos os direitos reservados</p>
+  </footer>
+</body>
+</html>
